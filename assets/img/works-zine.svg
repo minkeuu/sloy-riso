@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" role="img" aria-label="Демонстрационный оттиск: обложка зина A5">
+  <defs>
+    <pattern id="hd3" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#17140F"/></pattern>
+  </defs>
+  <rect width="600" height="848" fill="#FBF8F0"/>
+  <rect x="60" y="120" width="480" height="88" fill="#FFC400" opacity="0.95"/>
+  <rect x="76" y="184" width="480" height="88" fill="#FF4D94" opacity="0.85"/>
+  <circle cx="430" cy="430" r="110" fill="url(#hd3)" opacity="0.5"/>
+  <circle cx="418" cy="442" r="110" fill="none" stroke="#0E6BD8" stroke-width="4" opacity="0.8"/>
+  <rect x="60" y="580" width="320" height="112" fill="#17140F"/>
+  <text x="84" y="652" font-family="'IBM Plex Mono',monospace" font-size="46" fill="#FBF8F0">ЗИН №1</text>
+  <text x="60" y="760" font-family="'IBM Plex Mono',monospace" font-size="20" fill="#17140F" opacity="0.7">A5 · 16 СТР · 3 КРАСКИ · ДЕМО</text>
+</svg>

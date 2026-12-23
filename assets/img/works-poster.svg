@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" role="img" aria-label="Демонстрационный оттиск: постер A3, другой макет">
+  <defs>
+    <pattern id="hd2" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.2" cy="2.2" r="1.5" fill="#0E6BD8"/></pattern>
+    <pattern id="hdy" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#FFC400"/></pattern>
+  </defs>
+  <rect width="600" height="848" fill="#FBF8F0"/>
+  <circle cx="330" cy="300" r="170" fill="#0E6BD8" opacity="0.9"/>
+  <circle cx="316" cy="314" r="170" fill="url(#hd2)" opacity="0.4"/>
+  <rect x="90" y="430" width="420" height="84" fill="#FF4D94" opacity="0.9"/>
+  <rect x="90" y="430" width="420" height="84" fill="url(#hdy)" opacity="0.35"/>
+  <rect x="90" y="540" width="250" height="150" fill="none" stroke="#17140F" stroke-width="2.5" opacity="0.6"/>
+  <text x="90" y="742" font-family="'IBM Plex Mono',monospace" font-size="28" fill="#17140F">МАКЕТ №2 · A3</text>
+  <text x="90" y="780" font-family="'IBM Plex Mono',monospace" font-size="20" fill="#17140F" opacity="0.7">3 КРАСКИ · ДЕМО-ОТТИСК</text>
+</svg>

@@ -3,268 +3,239 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#F2EEE6">
-<meta name="description" content="СЛОЙ — вымышленная ризо-студия: постеры, зины и открытки малыми тиражами. Демонстрационный сайт: цены ориентировочные, образцы концепт.">
-<title>СЛОЙ — ризо-студия: постеры, зины, открытки малыми тиражами</title>
-<link rel="stylesheet" href="assets/styles.css">
+<title>СЛОЙ — студия ризографии: постеры, зины и открытки малыми тиражами</title>
+<meta name="description" content="Демонстрационный сайт вымышленной ризо-студии «СЛОЙ»: печать постеров, зинков и открыток малыми тиражами. Фактура, спот-цвета и онлайн-деморасчёт тиража.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F3EFE4'/%3E%3Ccircle cx='13' cy='14' r='9' fill='%23FF4D94'/%3E%3Crect x='12' y='15' width='14' height='11' fill='%230E6BD8' opacity='.85'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body id="top">
+<body>
+<a class="skip" href="#works">К содержанию</a>
 
-<header class="top">
-  <div class="top-in">
-    <a class="logo" href="#top"><i aria-hidden="true"></i>СЛОЙ<span class="logo-sub mono">ризо-студия</span></a>
-    <nav aria-label="Разделы">
-      <a href="#facts">Чем интересна</a>
-      <a href="#samples">Фактура и цвет</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="#top">СЛО<span>Й</span></a>
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="#works">Примеры</a>
+      <a href="#why">Почему ризо</a>
+      <a href="#process">Процесс</a>
       <a href="#calc">Расчёт</a>
     </nav>
+    <a class="btn btn-dark head-cta" href="#calc">Заявка</a>
   </div>
 </header>
 
-<main>
-<section class="hero wrap">
-  <div class="hero-text">
-    <p class="kick mono">Постеры · зины · открытки</p>
-    <h1>Печатаем <em>слоями,</em><br>малыми тиражами</h1>
-    <div class="tex-strip" aria-hidden="true">
-      <svg viewBox="0 0 360 110" preserveAspectRatio="xMidYMid slice">
-        <defs><pattern id="tex-ht" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="2.6" fill="#E8388F"/></pattern></defs>
-        <rect width="360" height="110" fill="url(#tex-ht)"/>
-        <rect x="236" y="18" width="44" height="74" fill="#2F49D1" opacity=".4"/>
-        <rect x="262" y="30" width="90" height="50" fill="#FFC646" opacity=".95"/>
-        <rect width="360" height="110" fill="#191615" filter="url(#hero-noise)" opacity=".15"/>
-      </svg>
+<main id="top">
+  <!-- 1. Показ результата: крупный демо-оттиск -->
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="kicker">ризо-студия · постеры · зины · открытки</p>
+      <h1>Печатаем постеры, зины и открытки <span class="mis">малыми тиражами</span></h1>
+      <p class="lede">Спот-цвета, растр и смещение слоёв — оттиск не повторит офсет.</p>
+      <div class="cta-row">
+        <a class="btn btn-dark" href="#calc">Рассчитать тираж</a>
+        <a class="link-more" href="#works">Смотреть примеры</a>
+      </div>
+      <p class="hero-est mono"><span id="heroEstVal">A3 · 100 ЭКЗ. · 2 КР. ≈ 1 830 ₽</span> · ДЕМО · <a href="#calc">настроить</a></p>
+      <p class="chips-row mono">
+        <span>тираж от 10</span><span>A3 · A5 · A6</span><span>1–4 краски</span>
+      </p>
     </div>
-    <p class="lede">Спот-краски ложатся отдельными прогонками — наложения, полутон и зерно бумаги видно вблизи. Печатаем для художников, дизайнеров и небольших брендов.</p>
-    <p class="price-row"><span class="price-num mono">от 380 ₽</span><span class="price-note">за тираж 10 открыток, 1 цвет. <b>Демо-цена</b>, не оферта.</span></p>
-    <div class="row">
-      <a class="btn btn-ink" href="#calc">Рассчитать тираж</a>
-      <a class="btn" href="#samples">Смотреть фактуру</a>
-    </div>
-    <ul class="chips mono">
-      <li>тираж 10–500</li>
-      <li>А2–открытка</li>
-      <li>1–4 цвета</li>
-    </ul>
-  </div>
-  <div class="hero-art">
-    <svg viewBox="0 0 560 600" role="img" aria-label="Концепт-образцы печати: постер с наложением розового и синего, жёлтый зин и открытка">
-      <defs>
-        <pattern id="hero-ht" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.4" fill="#E8388F"/></pattern>
-        <pattern id="hero-ht2" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.4" fill="#2F49D1"/></pattern>
-        <filter id="hero-noise" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.55 0"/><feComposite operator="in" in2="SourceGraphic"/></filter>
-      </defs>
-      <g transform="rotate(-4 210 250)">
-        <rect x="60" y="40" width="300" height="420" fill="#FBF8F1" stroke="#191615" stroke-width="2"/>
-        <circle cx="205" cy="195" r="92" fill="url(#hero-ht)"/>
-        <circle cx="272" cy="258" r="92" fill="#2F49D1" opacity=".5"/>
-        <rect x="60" y="40" width="300" height="420" fill="#191615" filter="url(#hero-noise)" opacity=".2"/>
-        <rect x="92" y="372" width="180" height="10" fill="#191615"/>
-        <rect x="92" y="394" width="120" height="10" fill="#191615" opacity=".5"/>
-      </g>
-      <g transform="rotate(5 430 385)">
-        <rect x="330" y="250" width="200" height="270" fill="#FFC646" stroke="#191615" stroke-width="2"/>
-        <rect x="352" y="278" width="156" height="12" fill="#191615"/>
-        <rect x="352" y="302" width="118" height="12" fill="#191615" opacity=".55"/>
-        <rect x="352" y="356" width="156" height="96" fill="url(#hero-ht2)" opacity=".8"/>
-      </g>
-      <g transform="rotate(-8 185 520)">
-        <rect x="80" y="468" width="210" height="122" fill="#FBF8F1" stroke="#191615" stroke-width="2"/>
-        <rect x="96" y="486" width="120" height="10" fill="#0E9E6E"/>
-        <rect x="96" y="508" width="170" height="8" fill="#191615" opacity=".5"/>
-      </g>
-    </svg>
-    <p class="cap mono">Концепт-отрисовки образцов. Не фотография печати.</p>
-  </div>
-</section>
+    <figure class="hero-print">
+      <img src="assets/img/hero-print.svg" alt="Демонстрационный оттиск: постер A3 в розовый и синий — растр, наложения и смещение слоёв" width="600" height="848">
+      <figcaption class="cap"><span>ДЕМО-ОТТИСК · КОНЦЕПТ</span><span>ПОСТЕР A3 · 2 КРАСКИ</span></figcaption>
+    </figure>
+  </section>
 
-<section id="facts" class="facts">
-  <div class="wrap">
-    <h2>Чем интересна ризография</h2>
-    <p class="sec-note mono">Малый тираж без офсетных затрат: каждый цвет — отдельный слой и отдельный прогон.</p>
-    <ol class="why">
-      <li>
-        <span class="idx mono">01</span>
-        <div><h3>Краски — это слои</h3><p>Каждый спот-цвет печатается своим мастер-слоем. Цвет плотный и честный, без растровой сетки офсета; наложения дают третьи и четвёртые оттенки.</p></div>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="28" cy="36" r="20" fill="#E8388F" opacity=".8"/><circle cx="44" cy="36" r="20" fill="#2F49D1" opacity=".6"/></svg>
-      </li>
-      <li>
-        <span class="idx mono">02</span>
-        <div><h3>Полутон и зерно видны вблизи</h3><p>Полутоковый растр и лёгкое смещение слоёв — характерная фактура ризо. На постере и зине она работает как авторский приём, а не как дефект.</p></div>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><defs><pattern id="why-ht" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.1" fill="#191615"/></pattern></defs><rect x="10" y="10" width="52" height="52" fill="url(#why-ht)"/></svg>
-      </li>
-      <li>
-        <span class="idx mono">03</span>
-        <div><h3>Плотная и цветная бумага</h3><p>Офсет 120–200 г/м², цветная и крафт-бумага: тираж выглядит как готовый предмет, а не как листовка. Открытки можно печатать одноцветно и дёшево.</p></div>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="10" y="26" width="44" height="34" fill="#FBF8F1" stroke="#191615" stroke-width="2"/><rect x="16" y="18" width="44" height="34" fill="#FFC646" stroke="#191615" stroke-width="2"/><rect x="22" y="10" width="44" height="34" fill="#FBF8F1" stroke="#191615" stroke-width="2"/></svg>
-      </li>
-      <li>
-        <span class="idx mono">04</span>
-        <div><h3>Тираж от 10 и быстрые правки</h3><p>Мастер-слой готовится один раз, дальше прогон быстрый. Между тиражами можно поменять цвет или текст: новый мастер-слой дешевле офсетных форм.</p></div>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="12" y="46" width="48" height="8" fill="#191615"/><rect x="12" y="34" width="48" height="8" fill="#E8388F"/><rect x="12" y="22" width="48" height="8" fill="#2F49D1"/><rect x="12" y="10" width="48" height="8" fill="#FFC646"/></svg>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section id="samples" class="samples">
-  <div class="wrap">
-    <h2>Фактура и цвет</h2>
-    <p class="sec-note mono">Галерея ниже — концепт-отрисовки для демонстрации цвета и наложений, а не фотография реальных тиражей студии.</p>
-    <div class="gallery">
-      <figure>
-        <svg viewBox="0 0 300 380" role="img" aria-label="Концепт постера А2: розовый полутон и синий круг с наложением">
-          <defs><pattern id="g1-ht" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.4" fill="#E8388F"/></pattern></defs>
-          <rect x="4" y="4" width="292" height="372" fill="#FBF8F1" stroke="#191615" stroke-width="2"/>
-          <circle cx="140" cy="150" r="82" fill="url(#g1-ht)"/>
-          <circle cx="176" cy="186" r="82" fill="#2F49D1" opacity=".55"/>
-          <rect x="34" y="300" width="160" height="10" fill="#191615"/>
-          <rect x="34" y="322" width="110" height="10" fill="#191615" opacity=".5"/>
-        </svg>
-        <figcaption><b>Постер А2</b> · флуо-розовый + синий, 2 прогона · белая офсетная 160 г/м² · <span class="tag mono">концепт</span></figcaption>
-      </figure>
-      <figure>
-        <svg viewBox="0 0 300 380" role="img" aria-label="Концепт обложки зина А5: жёлтый фон, розовый блок, синие полосы">
-          <defs><pattern id="g2-ht" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.1" fill="#E8388F"/></pattern></defs>
-          <rect x="4" y="4" width="292" height="372" fill="#FFC646" stroke="#191615" stroke-width="2"/>
-          <rect x="30" y="34" width="180" height="14" fill="#191615"/>
-          <rect x="30" y="60" width="130" height="14" fill="#191615" opacity=".55"/>
-          <rect x="30" y="120" width="240" height="130" fill="#E8388F" opacity=".75"/>
-          <rect x="30" y="280" width="240" height="10" fill="#191615" opacity=".7"/>
-          <rect x="200" y="290" width="70" height="60" fill="url(#g2-ht)"/>
-        </svg>
-        <figcaption><b>Зин А5</b> · жёлтый + розовый + синий, 3 прогона · офсетная 120 г/м² · <span class="tag mono">концепт</span></figcaption>
-      </figure>
-      <figure>
-        <svg viewBox="0 0 300 380" role="img" aria-label="Концепт открытки: зелёный круг и полосы, один цвет">
-          <rect x="4" y="4" width="292" height="372" fill="#FBF8F1" stroke="#191615" stroke-width="2"/>
-          <circle cx="150" cy="150" r="70" fill="#0E9E6E"/>
-          <rect x="60" y="270" width="180" height="10" fill="#0E9E6E"/>
-          <rect x="60" y="292" width="130" height="10" fill="#0E9E6E" opacity=".6"/>
-        </svg>
-        <figcaption><b>Открытка 105×148</b> · зелёный, 1 прогон · белая офсетная 200 г/м² · <span class="tag mono">концепт</span></figcaption>
-      </figure>
-      <figure>
-        <svg viewBox="0 0 300 380" role="img" aria-label="Концепт постера А3 на синей бумаге: жёлтый полутон и розовый круг">
-          <defs><pattern id="g4-ht" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.6" fill="#FFC646"/></pattern></defs>
-          <rect x="4" y="4" width="292" height="372" fill="#2F49D1" stroke="#191615" stroke-width="2"/>
-          <circle cx="130" cy="140" r="80" fill="url(#g4-ht)"/>
-          <circle cx="180" cy="190" r="80" fill="#E8388F" opacity=".8"/>
-          <rect x="34" y="310" width="150" height="10" fill="#FBF8F1"/>
-        </svg>
-        <figcaption><b>Постер А3</b> · жёлтый + розовый на синей бумаге · <span class="tag mono">концепт</span></figcaption>
-      </figure>
+  <!-- 2. Примеры: индексная сетка, крупно -->
+  <section class="works wrap" id="works">
+    <div class="sec-head">
+      <h2>Примеры печати</h2>
+      <p class="sec-note">Оттиски демонстрационные: собственные макеты, не заказы клиентов. Цены — ориентир из деморасчёта ниже.</p>
     </div>
-    <div class="inks" aria-label="Спот-краски студии">
-      <span class="ink mono"><i style="background:#E8388F"></i>флуо-розовый</span>
-      <span class="ink mono"><i style="background:#2F49D1"></i>синий</span>
-      <span class="ink mono"><i style="background:#FFC646"></i>жёлтый</span>
-      <span class="ink mono"><i style="background:#0E9E6E"></i>зелёный</span>
-    </div>
-    <p class="inks-note">Краски печатаются по отдельности; наложения и полутон показаны в образцах выше. Палитра расширится по согласованию макета.</p>
-
-    <p class="refs-title">Референс настоящей печати</p>
-    <div class="refs">
-      <figure>
-        <img src="assets/img/ref-smallrun.jpg" alt="Референсное фото: стол с малой печатью — зины, открытки и постеры спот-красками" width="1080" height="1620">
-        <figcaption>Референс малой печати: зины, открытки и постеры на столе. Фото: <a href="https://unsplash.com/photos/a-table-topped-with-lots-of-different-types-of-posters-ejDHwMet0iE" rel="noopener">tommao wang</a>, Unsplash License. <b>Не тираж студии.</b></figcaption>
+    <div class="works-grid">
+      <figure class="work work-big">
+        <img src="assets/img/works-poster.svg" alt="Демо-оттиск постера A3: синий круг и розовая полоса с растром" width="600" height="848">
+        <figcaption class="cap"><span>ПОСТЕР A3 · 3 КРАСКИ</span><span>ОТ 1 125 ₽ · 10 ЭКЗ.</span></figcaption>
       </figure>
-      <figure>
-        <img src="assets/img/ref-ink.jpg" alt="Референсное фото: фактура краски на бумаге, крупный план печатного постера" width="1080" height="1473">
-        <figcaption>Референс фактуры краски на бумаге (леттерпресc). Фото: <a href="https://unsplash.com/photos/white-and-pink-labeled-box-lQ0B71tYOkE" rel="noopener">Nik</a>, Unsplash License. <b>Не тираж студии.</b></figcaption>
-      </figure>
+      <div class="works-col">
+        <figure class="work">
+          <img src="assets/img/works-zine.svg" alt="Демо-обложка зина A5: жёлтая и розовая полосы, растровый круг" width="600" height="848">
+          <figcaption class="cap"><span>ЗИН A5 · 16 СТР · 3 КРАСКИ</span><span>ОТ 856 ₽ · 10 ЭКЗ.</span></figcaption>
+        </figure>
+        <figure class="work">
+          <img src="assets/img/works-postcard.svg" alt="Демо-оттиск открытки A6: розовая полуокружность и синий прямоугольник" width="600" height="400">
+          <figcaption class="cap"><span>ОТКРЫТКА A6 · 2 КРАСКИ</span><span>ОТ 798 ₽ · 50 ЭКЗ.</span></figcaption>
+        </figure>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="calc" class="calc">
-  <div class="wrap">
-    <h2>Деморасчёт тиража</h2>
-    <p class="sec-note mono">Ориентировочные демо-цены для понимания порядка сумм. Итог можно перенести в заявку.</p>
+  <!-- 3. Объяснение: почему ризо -->
+  <section class="why wrap" id="why">
+    <div class="sec-head">
+      <h2>Почему ризо</h2>
+      <p class="sec-note">Чем печатать малые тиражи, если офсет и цифра не про характер?</p>
+    </div>
+    <div class="facts">
+      <article class="fact">
+        <p class="fact-num mono">01</p>
+        <h3>Слои вместо печатных форм</h3>
+        <p>Каждый цвет — отдельный мастер и прогон. Нет форм и долгой подготовки: тираж из 10–100 экземпляров выгоден, а правка макета не меняет цену тиража.</p>
+      </article>
+      <article class="fact">
+        <p class="fact-num mono">02</p>
+        <h3>Спот-цвета и наложения</h3>
+        <p>Флуоресцентная роза, глубокий синий, жёлтый, зелёный. Слои накладываются как multiply-краска и дают новые оттенки, а не имитацию CMYK.</p>
+      </article>
+      <article class="fact">
+        <p class="fact-num mono">03</p>
+        <h3>Фактура и зерно</h3>
+        <p>Растр, живое смещение слоёв и зерно бумаги. Оттиск читают руками: это печать, а не картинка с листа.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. Процесс: закреплённая панель слоёв + шаги -->
+  <section class="process wrap" id="process">
+    <div class="sec-head">
+      <h2>Как печатаем</h2>
+      <p class="sec-note">Схема процесса — типовая для ризографии; под каждый тираж подстраиваем бумагу и палитру.</p>
+    </div>
+    <div class="process-grid">
+      <div class="layers-panel" aria-hidden="true">
+        <div class="layer-bar lb1"><span class="mono">ПРОГОН 1 · РОЗОВАЯ</span></div>
+        <div class="layer-bar lb2"><span class="mono">ПРОГОН 2 · СИНЯЯ</span></div>
+        <div class="layer-bar lb3"><span class="mono">ПРОГОН 3 · ЖЁЛТАЯ</span></div>
+        <div class="layer-bar lb4"><span class="mono">ПРОГОН 4 · ЗЕЛЁНАЯ</span></div>
+        <p class="mono layers-note">+ СУШКА МЕЖДУ ПРОГОНАМИ</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step-num mono">01</span><div><h3>Файл</h3><p>PDF с разложенными по цветам слоями и вылетами 3 мм. Палитру красок согласуем до печати.</p></div></li>
+        <li class="step"><span class="step-num mono">02</span><div><h3>Слои и прогон</h3><p>Делаем тестовый оттиск: проверяем регистр, плотность и наложения. Вы правите слои, а не «весь макет».</p></div></li>
+        <li class="step"><span class="step-num mono">03</span><div><h3>Тираж и сушка</h3><p>Печатаем прогон за прогоном с сушкой между слоями. Небольшие тиражи не ждут очереди.</p></div></li>
+        <li class="step"><span class="step-num mono">04</span><div><h3>Постобработка</h3><p>Резка, фальцовка зина, пробивка и упаковка открыток. Отдаем тираж целиком, одним пакетом.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. Действие: деморасчёт и проверка заявки -->
+  <section class="calc wrap" id="calc">
+    <div class="sec-head">
+      <h2>Деморасчёт</h2>
+      <p class="sec-note">Ориентировочные демо-цены, не оферта. Форма ниже ничего не отправляет: заявка собирается в браузере.</p>
+    </div>
     <div class="calc-grid">
-      <form class="controls" id="calcForm" aria-label="Параметры тиража">
-        <fieldset>
-          <legend>Формат</legend>
-          <div class="seg" role="radiogroup" aria-label="Формат листа">
-            <label><input type="radio" name="format" value="a2"><span>А2 · 420×594</span></label>
-            <label><input type="radio" name="format" value="a3" checked><span>А3 · 297×420</span></label>
-            <label><input type="radio" name="format" value="a4"><span>А4 · 210×297</span></label>
-            <label><input type="radio" name="format" value="a5"><span>А5 · 148×210</span></label>
-            <label><input type="radio" name="format" value="pc"><span>открытка 105×148</span></label>
+      <form class="calc-controls" id="calcForm">
+        <fieldset class="ctl">
+          <legend class="mono">Формат</legend>
+          <div class="opt-grid" role="radiogroup" aria-label="Формат оттиска">
+            <label class="opt"><input type="radio" name="format" value="a3" checked><span class="opt-body"><b>Постер A3</b><span class="mono">1 лист · 7,5 ₽/лист</span></span></label>
+            <label class="opt"><input type="radio" name="format" value="a2"><span class="opt-body"><b>Постер A2</b><span class="mono">1 лист · 12 ₽/лист</span></span></label>
+            <label class="opt"><input type="radio" name="format" value="a5"><span class="opt-body"><b>Зин A5 · 16 стр.</b><span class="mono">4 листа · 3,2 ₽/лист</span></span></label>
+            <label class="opt"><input type="radio" name="format" value="a6"><span class="opt-body"><b>Открытка A6</b><span class="mono">1 лист · 2,2 ₽/лист</span></span></label>
           </div>
         </fieldset>
-        <fieldset>
-          <legend>Тираж, экземпляров</legend>
-          <div class="range-row">
-            <input type="range" id="runRange" min="10" max="500" step="5" value="50" aria-label="Тираж, ползунок">
-            <input type="number" id="runNum" min="10" max="500" step="1" value="50" aria-label="Тираж, число">
+        <fieldset class="ctl">
+          <legend class="mono">Тираж, экземпляров</legend>
+          <div class="run-row">
+            <input type="range" id="runRange" min="10" max="500" step="5" value="100" aria-label="Тираж, слайдер">
+            <input type="number" id="runNum" min="10" max="500" step="1" value="100" inputmode="numeric" aria-label="Тираж, число">
+          </div>
+          <div class="chips" role="group" aria-label="Быстрый выбор тиража">
+            <button type="button" class="chip mono" data-run="10">10</button>
+            <button type="button" class="chip mono" data-run="50">50</button>
+            <button type="button" class="chip mono" data-run="100">100</button>
+            <button type="button" class="chip mono" data-run="250">250</button>
+            <button type="button" class="chip mono" data-run="500">500</button>
           </div>
         </fieldset>
-        <fieldset>
-          <legend>Количество цветов</legend>
-          <div class="seg" role="radiogroup" aria-label="Количество цветов">
-            <label><input type="radio" name="colors" value="1"><span>1</span></label>
-            <label><input type="radio" name="colors" value="2" checked><span>2</span></label>
-            <label><input type="radio" name="colors" value="3"><span>3</span></label>
-            <label><input type="radio" name="colors" value="4"><span>4</span></label>
+        <fieldset class="ctl">
+          <legend class="mono">Краски (прогоны)</legend>
+          <div class="chips" role="radiogroup" aria-label="Количество красок">
+            <button type="button" class="chip chip-color mono" data-colors="1"><i class="dot d1"></i>1</button>
+            <button type="button" class="chip chip-color mono" data-colors="2"><i class="dot d2"></i>2</button>
+            <button type="button" class="chip chip-color mono" data-colors="3"><i class="dot d3"></i>3</button>
+            <button type="button" class="chip chip-color mono" data-colors="4"><i class="dot d4"></i>4</button>
           </div>
         </fieldset>
-        <label class="check"><input type="checkbox" id="doubleSide"> Двусторонняя печать (второй прогон на каждую сторону)</label>
       </form>
-      <aside class="result" aria-label="Результат расчёта">
-        <p class="res-total mono" id="resTotal" aria-live="polite">—</p>
-        <p class="res-per" id="resPer">—</p>
-        <div class="res-break" id="resBreak"></div>
-        <p class="demo-tag mono">Демо-расчёт. Не оферта и не счёт.</p>
-        <button class="btn btn-ink" id="toForm" type="button">Перенести в заявку</button>
+      <aside class="calc-out" aria-live="polite">
+        <div class="preview" id="preview" aria-hidden="true">
+          <div class="pv-layer"></div><div class="pv-layer"></div><div class="pv-layer"></div><div class="pv-layer"></div>
+          <div class="pv-dots"></div>
+        </div>
+        <p class="cap mono" id="previewCap">ПОСТЕР A3 · 100 ЭКЗ. · 2 КР.</p>
+        <dl class="breakdown mono" id="breakdown"></dl>
+        <p class="total" id="total">≈ 0 ₽</p>
+        <p class="per-copy mono" id="perCopy">≈ 0 ₽ / экземпляр</p>
+        <p class="out-note mono">ОРИЕНТИРОВОЧНО · ДЕМО-ЦЕНЫ · НЕ ОФЕРТА</p>
       </aside>
     </div>
-  </div>
-</section>
 
-<section id="zayavka" class="zayavka">
-  <div class="wrap">
-    <h2>Заявка</h2>
-    <p class="sec-note mono">Демонстрационная форма: ничего не отправляется, не сохраняется и не уходит на сервер. Проверка идёт только в браузере.</p>
-    <form id="orderForm" novalidate>
-      <div class="sumBox mono" id="sumBox" aria-live="polite"></div>
-      <div class="order-grid">
-        <div class="field">
-          <label for="fName">Имя</label>
-          <input id="fName" name="name" type="text" autocomplete="name" required>
-          <span class="err" id="errName" role="alert"></span>
-        </div>
-        <div class="field">
-          <label for="fContact">Контакт: почта, @телеграм или телефон</label>
-          <input id="fContact" name="contact" type="text" autocomplete="email" required>
-          <span class="err" id="errContact" role="alert"></span>
-        </div>
-        <div class="field field-wide">
-          <label for="fComment">Комментарий к макету (не обязательно)</label>
-          <textarea id="fComment" name="comment" rows="3"></textarea>
-        </div>
+    <form class="request" id="requestForm" novalidate>
+      <h3>Проверить итог заявки</h3>
+      <p class="sec-note">Соберём параметры тиража и цену в одну заявку — проверьте её здесь же.</p>
+      <div class="req-grid">
+        <label class="field">
+          <span class="mono">Имя</span>
+          <input type="text" id="reqName" name="name" autocomplete="name" placeholder="Как к вам обращаться">
+        </label>
+        <label class="field">
+          <span class="mono">Контакт</span>
+          <input type="text" id="reqContact" name="contact" placeholder="@telegram или e-mail">
+        </label>
+        <label class="field field-wide">
+          <span class="mono">Комментарий</span>
+          <textarea id="reqComment" name="comment" rows="2" placeholder="Бумага, сроки, пожелания к цвету — необязательно"></textarea>
+        </label>
       </div>
-      <div class="row form-row">
-        <button class="btn btn-ink" type="submit">Проверить заявку</button>
-        <button class="btn" type="button" id="backToCalc">Изменить параметры</button>
+      <div class="req-actions">
+        <button type="submit" class="btn btn-dark">Собрать заявку</button>
+        <p class="form-note mono">ДЕМО-ФОРМА: ДАННЫЕ ОСТАЮТСЯ В БРАУЗЕРЕ И НИКУДА НЕ ОТПРАВЛЯЮТСЯ</p>
       </div>
-      <div class="checkPanel" id="checkPanel" hidden>
-        <p class="cp-title mono">Заявка проверена локально</p>
-        <p id="cpBody"></p>
-        <p class="cp-note mono">Это демо: данные никуда не отправлены и не сохранены. Реальная отправка форм на сайте отключена.</p>
+      <p class="err" id="reqErr" role="alert" hidden></p>
+      <div class="req-summary" id="reqSummary" hidden aria-live="polite">
+        <h4 class="mono" id="reqId">ЗАЯВКА</h4>
+        <dl class="breakdown mono" id="reqRows"></dl>
+        <div class="req-sum-actions">
+          <button type="button" class="btn btn-ghost" id="copyBtn">Скопировать текст заявки</button>
+          <button type="button" class="btn btn-ghost" id="resetBtn">Собрать заново</button>
+        </div>
+        <p class="form-note mono">ЭТО ДЕМОНСТРАЦИЯ: ЗАЯВКА СОБРАНА ЛОКАЛЬНО, ОТСУТСТВУЕТ ОТПРАВКА НА СЕРВЕР</p>
       </div>
     </form>
-  </div>
-</section>
+  </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="mono">СЛОЙ — вымышленная ризо-студия. Демонстрационный сайт: цены ориентировочные (демо), образцы — концепт-отрисовки, заказы не принимаются.</p>
-    <p class="mono">Клиенты, отзывы и выполненные заказы намеренно не показаны. Решения и проверки: qa/decisions.md.</p>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="logo foot-logo">СЛО<span>Й</span></p>
+      <p class="foot-line">Студия ризографии «СЛОЙ» — вымышленный бренд. Демонстрационный сайт: оттиски, цены и контакты концепт-демо, не оферта и не портфолио.</p>
+    </div>
+    <div class="mono foot-col">
+      <p>ДЕМО-КОНТАКТЫ</p>
+      <p>hello@sloy.example</p>
+      <p>TG @sloy.demo</p>
+      <p>мастерская-демо, без адреса</p>
+    </div>
+    <nav class="mono foot-col" aria-label="Разделы в подвале">
+      <p>РАЗДЕЛЫ</p>
+      <a href="#works">Примеры</a>
+      <a href="#why">Почему ризо</a>
+      <a href="#process">Процесс</a>
+      <a href="#calc">Расчёт и заявка</a>
+    </nav>
   </div>
+  <div class="wrap foot-base mono"><span>© 2026 СЛОЙ · ОТТИСКИ И ЦЕНЫ — КОНЦЕПТ</span></div>
 </footer>
 
-<script src="assets/app.js"></script>
+<div class="sticky-total" id="stickyTotal" hidden>
+  <span class="mono" id="stickyTotalVal">≈ 0 ₽</span>
+  <a class="btn btn-pink" href="#requestForm">К заявке</a>
+</div>
+
+<script src="assets/js/app.js"></script>
 </body>
 </html>

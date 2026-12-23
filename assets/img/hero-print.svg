@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" role="img" aria-label="Демонстрационный оттиск: постер A3 в две краски">
+  <defs>
+    <pattern id="hd" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.7" fill="#17140F"/></pattern>
+    <pattern id="hdp" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#FF4D94"/></pattern>
+  </defs>
+  <rect width="600" height="848" fill="#FBF8F0"/>
+  <circle cx="286" cy="296" r="188" fill="#FF4D94" opacity="0.92"/>
+  <circle cx="300" cy="310" r="188" fill="url(#hdp)" opacity="0.45"/>
+  <rect x="124" y="384" width="376" height="276" fill="#0E6BD8" opacity="0.88"/>
+  <rect x="112" y="372" width="376" height="276" fill="none" stroke="#17140F" stroke-width="2" opacity="0.45"/>
+  <rect x="64" y="112" width="230" height="118" fill="url(#hd)" opacity="0.3"/>
+  <rect x="404" y="140" width="120" height="120" fill="none" stroke="#FF4D94" stroke-width="3"/>
+  <text x="64" y="742" font-family="'IBM Plex Mono',monospace" font-size="28" fill="#17140F">СЛОЙ · ПОСТЕР A3</text>
+  <text x="64" y="780" font-family="'IBM Plex Mono',monospace" font-size="20" fill="#17140F" opacity="0.7">2 КРАСКИ · ДЕМО-ОТТИСК</text>
+</svg>
